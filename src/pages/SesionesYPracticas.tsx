@@ -42,7 +42,14 @@ const SesionesYPracticas = () => {
     "Sodomización"
   ]
 
-
+  const limites = [
+    "Mis prácticas y sesiones absolutamente NO incluyen sexo convencional",
+    "No realizo sesiones con menores de edad o personas con impedimentos físicos o mentales",
+    "No realizo sesiones con animales",
+    "No realizo ninguna práctica que atente contra la salud y la integridad física o mental",
+    "No scat, No adult baby, No pongo enemas",
+    "No realizo lucha erótica"
+  ]
 
   return (
     <div className="min-h-screen bg-background">
