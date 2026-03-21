@@ -66,7 +66,7 @@ export default function ListaDeseos() {
                   <li>Al realizar tu aportación, <strong className="text-gothic-gold">debes incluir en los comentarios del pedido</strong>:</li>
                   <ul className="list-[circle] pl-5 mt-1 space-y-1">
                     <li>La hora y fecha exacta de la donación</li>
-                    <li>Forma de conctacto</li>
+                    <li>Forma de contacto</li>
                     <li>Tu nombre o seudónimo</li>
                   </ul>
                   <li>Sin esta información, no podré verificar tu donación.</li>
